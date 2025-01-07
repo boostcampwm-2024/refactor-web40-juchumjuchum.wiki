@@ -2,6 +2,9 @@
 📚[팀 빌딩](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%ED%8C%80-%EB%B9%8C%EB%94%A9)
 <br>
 📝[Git 전략](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%F0%9F%93%9DGit-%EC%A0%84%EB%9E%B5)
-<br>
+
 ## 회의록   
 🤝[1월 7일](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/240107%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+## 개발일지   
+[[1주 2일차 합동 개발 일지](marketCap 데이터 null 이슈 해결)](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%5B1%EC%A3%BC-2%EC%9D%BC%EC%B0%A8-%ED%95%A9%EB%8F%99-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80%5D(marketCap-%EB%8D%B0%EC%9D%B4%ED%84%B0-null-%EC%9D%B4%EC%8A%88-%ED%95%B4%EA%B2%B0))
