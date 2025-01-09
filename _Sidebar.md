@@ -4,7 +4,7 @@
 📝[Git 전략](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%F0%9F%93%9DGit-%EC%A0%84%EB%9E%B5)
 
 ## 회의록   
-🤝[1월 7일](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/240107%ED%9A%8C%EC%9D%98%EB%A1%9D)
+🤝[1월 7일](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/240107%ED%9A%8C%EC%9D%98%EB%A1%9D)   
 🤝[1월 8일](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/240108%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## 개발일지   
