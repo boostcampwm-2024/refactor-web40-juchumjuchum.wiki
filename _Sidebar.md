@@ -12,6 +12,9 @@
 <br>
 [인터셉터를 이용한 로거 개발기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%9D%B8%ED%84%B0%EC%85%89%ED%84%B0%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B1%B0-%EA%B0%9C%EB%B0%9C%EA%B8%B0)
 
+## 성능개선
+[서버 시작하자마자 수천 개의 쿼리가 발생한다고요? - 서버 초기화 시간 90% 개선하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%9C%EB%B2%84-%EC%8B%9C%EC%9E%91%ED%95%98%EC%9E%90%EB%A7%88%EC%9E%90-%EC%88%98%EC%B2%9C-%EA%B0%9C%EC%9D%98-%EC%BF%BC%EB%A6%AC%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%9C%EB%8B%A4%EA%B3%A0%EC%9A%94%3F-%E2%80%90-%EC%84%9C%EB%B2%84-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%8B%9C%EA%B0%84-90%25-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
+
 ## 자료
 [성능 테스트와 부하, 스트레스 테스트](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%EB%B6%80%ED%95%98,-%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4-%ED%85%8C%EC%8A%A4%ED%8A%B8)    
 [부하 테스트 툴 정리 및 비교](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%A0%95%EB%A6%AC)
