@@ -6,7 +6,8 @@
 ## 회의록
 ### 1주차   
 🤝[1월 7일](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/240107%ED%9A%8C%EC%9D%98%EB%A1%9D)   
-🤝[1월 8일](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/240108%ED%9A%8C%EC%9D%98%EB%A1%9D)
+🤝[1월 8일](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/240108%ED%9A%8C%EC%9D%98%EB%A1%9D)  
+🤝[1월 9일](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/240109-%ED%9A%8C%EC%9D%98%EB%A1%9D)  
 ### 2주차
 🤝[1월 13일](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/240113(2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D))   
 
