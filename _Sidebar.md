@@ -25,4 +25,5 @@
 ## 학습 정리 
 [성능 테스트와 부하, 스트레스 테스트](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%EB%B6%80%ED%95%98,-%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4-%ED%85%8C%EC%8A%A4%ED%8A%B8)    
 [부하 테스트 툴 정리 및 비교](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%A0%95%EB%A6%AC)   
-[nGrinder 설치및 실행 방법](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/nGrinder-%EC%84%A4%EC%B9%98%EB%B0%8F-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)
+[nGrinder 설치및 실행 방법](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/nGrinder-%EC%84%A4%EC%B9%98%EB%B0%8F-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)   
+[nGrinder 접속 방법 및 사용방법](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/nGrinder-%EC%A0%91%EC%86%8D-%EB%B0%A9%EB%B2%95-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95)
