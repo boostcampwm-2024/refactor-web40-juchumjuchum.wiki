@@ -22,6 +22,6 @@
 ## 팀회고
 [1주차 팀회고](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0)
 
-## 자료
+## 학습 정리 
 [성능 테스트와 부하, 스트레스 테스트](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%EB%B6%80%ED%95%98,-%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4-%ED%85%8C%EC%8A%A4%ED%8A%B8)    
 [부하 테스트 툴 정리 및 비교](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%A0%95%EB%A6%AC)
