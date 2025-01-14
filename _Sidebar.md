@@ -14,6 +14,8 @@
 ## 개발일지   
 - [[1주 2일차 합동 개발 일지](marketCap 데이터 null 이슈 해결)](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%5B1%EC%A3%BC-2%EC%9D%BC%EC%B0%A8-%ED%95%A9%EB%8F%99-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80%5D(marketCap-%EB%8D%B0%EC%9D%B4%ED%84%B0-null-%EC%9D%B4%EC%8A%88-%ED%95%B4%EA%B2%B0))
 - [인터셉터를 이용한 로거 개발기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%9D%B8%ED%84%B0%EC%85%89%ED%84%B0%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B1%B0-%EA%B0%9C%EB%B0%9C%EA%B8%B0)
+- [배포 환경에서 웹 소캣 연결 실패 문제 해결](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EB%B0%B0%ED%8F%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%EC%9B%B9-%EC%86%8C%EC%BA%A3-%EC%97%B0%EA%B2%B0-%EC%8B%A4%ED%8C%A8-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
+- [Github Actions를 이용한 CI CD 구축](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/Github-Actions%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-CI-CD-%EA%B5%AC%EC%B6%95)
 
 ## 성능개선
 - [서버 시작하자마자 수천 개의 쿼리가 발생한다고요? - 서버 초기화 시간 90% 개선하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%9C%EB%B2%84-%EC%8B%9C%EC%9E%91%ED%95%98%EC%9E%90%EB%A7%88%EC%9E%90-%EC%88%98%EC%B2%9C-%EA%B0%9C%EC%9D%98-%EC%BF%BC%EB%A6%AC%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%9C%EB%8B%A4%EA%B3%A0%EC%9A%94%3F-%E2%80%90-%EC%84%9C%EB%B2%84-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%8B%9C%EA%B0%84-90%25-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
