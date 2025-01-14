@@ -12,18 +12,17 @@
 🤝[1월 13일](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/240113(2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D))   
 
 ## 개발일지   
-[[1주 2일차 합동 개발 일지](marketCap 데이터 null 이슈 해결)](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%5B1%EC%A3%BC-2%EC%9D%BC%EC%B0%A8-%ED%95%A9%EB%8F%99-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80%5D(marketCap-%EB%8D%B0%EC%9D%B4%ED%84%B0-null-%EC%9D%B4%EC%8A%88-%ED%95%B4%EA%B2%B0))
-<br>
-[인터셉터를 이용한 로거 개발기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%9D%B8%ED%84%B0%EC%85%89%ED%84%B0%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B1%B0-%EA%B0%9C%EB%B0%9C%EA%B8%B0)
+- [[1주 2일차 합동 개발 일지](marketCap 데이터 null 이슈 해결)](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%5B1%EC%A3%BC-2%EC%9D%BC%EC%B0%A8-%ED%95%A9%EB%8F%99-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80%5D(marketCap-%EB%8D%B0%EC%9D%B4%ED%84%B0-null-%EC%9D%B4%EC%8A%88-%ED%95%B4%EA%B2%B0))
+- [인터셉터를 이용한 로거 개발기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%9D%B8%ED%84%B0%EC%85%89%ED%84%B0%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B1%B0-%EA%B0%9C%EB%B0%9C%EA%B8%B0)
 
 ## 성능개선
-[서버 시작하자마자 수천 개의 쿼리가 발생한다고요? - 서버 초기화 시간 90% 개선하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%9C%EB%B2%84-%EC%8B%9C%EC%9E%91%ED%95%98%EC%9E%90%EB%A7%88%EC%9E%90-%EC%88%98%EC%B2%9C-%EA%B0%9C%EC%9D%98-%EC%BF%BC%EB%A6%AC%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%9C%EB%8B%A4%EA%B3%A0%EC%9A%94%3F-%E2%80%90-%EC%84%9C%EB%B2%84-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%8B%9C%EA%B0%84-90%25-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
+- [서버 시작하자마자 수천 개의 쿼리가 발생한다고요? - 서버 초기화 시간 90% 개선하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%9C%EB%B2%84-%EC%8B%9C%EC%9E%91%ED%95%98%EC%9E%90%EB%A7%88%EC%9E%90-%EC%88%98%EC%B2%9C-%EA%B0%9C%EC%9D%98-%EC%BF%BC%EB%A6%AC%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%9C%EB%8B%A4%EA%B3%A0%EC%9A%94%3F-%E2%80%90-%EC%84%9C%EB%B2%84-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%8B%9C%EA%B0%84-90%25-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
 
 ## 팀회고
-[1주차 팀회고](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0)
+- [1주차 팀회고](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0)
 
 ## 학습 정리 
-[성능 테스트와 부하, 스트레스 테스트](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%EB%B6%80%ED%95%98,-%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4-%ED%85%8C%EC%8A%A4%ED%8A%B8)    
-[부하 테스트 툴 정리 및 비교](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%A0%95%EB%A6%AC)   
-[nGrinder 설치및 실행 방법](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/nGrinder-%EC%84%A4%EC%B9%98%EB%B0%8F-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)   
-[nGrinder 접속 방법 및 사용방법](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/nGrinder-%EC%A0%91%EC%86%8D-%EB%B0%A9%EB%B2%95-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95)
+- [성능 테스트와 부하, 스트레스 테스트](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%EB%B6%80%ED%95%98,-%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4-%ED%85%8C%EC%8A%A4%ED%8A%B8)    
+- [부하 테스트 툴 정리 및 비교](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%A0%95%EB%A6%AC)   
+- [nGrinder 설치및 실행 방법](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/nGrinder-%EC%84%A4%EC%B9%98%EB%B0%8F-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)   
+- [nGrinder 접속 방법 및 사용방법](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/nGrinder-%EC%A0%91%EC%86%8D-%EB%B0%A9%EB%B2%95-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95)
