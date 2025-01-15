@@ -22,6 +22,13 @@
 - 이후 이벤트가 trigger 될 때마다 작성한 workflow가 실행된다
 
 ### workflows에 dev 브랜치 push 이벤트에 대한 job 등록하기
+- dev 브랜치에 push 이벤트가 발생하면
+- github에서 ubuntu 서버를 실행시키고
+- docker in docker 컨테이너를 설치
+- 소스코드를 가져오고, yarn 설정 캐싱
+- 패키지 의존성을 설치하고, 백엔드와 프론트엔드 코드 빌드
+- Dokcer hub에 로그인하고, Dockefile들을 기반으로 백엔드와 프론트엔드 docker image 빌드 및 푸시
+- NCP 서버 인스턴스에 접속 및 docker compose 실행
 
 [.github/deploy-dev.yml]
 
