@@ -31,3 +31,4 @@
 - [nGrinder 설치및 실행 방법](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/nGrinder-%EC%84%A4%EC%B9%98%EB%B0%8F-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)   
 - [nGrinder 접속 방법 및 사용방법](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/nGrinder-%EC%A0%91%EC%86%8D-%EB%B0%A9%EB%B2%95-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95)
 - [nGrinder Groovy Script 작성 방법](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/nGrinder-Groovy-Script-%EC%9E%91%EC%84%B1-%EB%B0%A9%EB%B2%95)
+- [github workflow 핵심 개념](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/github-workflow-%ED%95%B5%EC%8B%AC-%EA%B0%9C%EB%85%90)
