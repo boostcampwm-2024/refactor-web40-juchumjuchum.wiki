@@ -12,6 +12,7 @@
 ## CI/CD 프로세스
 
 - github actions를 이용한 CI/CD의 기본 구조는 github의 workflow를 활용하는 것
+- workflow 파일을 작성하기 위해 github workflow의 기본 개념부터 학습. [학습 정리](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/github-workflow-%ED%95%B5%EC%8B%AC-%EA%B0%9C%EB%85%90)
 - 순서
     - github actions 활성화
     - workflow YAML 파일 작성
