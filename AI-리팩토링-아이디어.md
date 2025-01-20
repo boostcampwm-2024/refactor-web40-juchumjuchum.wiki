@@ -10,15 +10,15 @@
 1. **시간 단위로 확인하는 주식 차트**
     - 주식마다 시간단위(일, 주, 월, 년)의 가격, 거래량을 확인할 수 있습니다.
 
-![image](https://github.com/user-attachments/assets/50e972c1-c0a6-412a-8744-b55bb5ff6805)
+![image](https://github.com/user-attachments/assets/e452f1eb-0c40-4a4c-ad9f-6e1b11476b67)
 
-1. **실시간 채팅**
+2. **실시간 채팅**
     - 주식 종목마다 존재하는 채팅방에 접속하여 실시간 소통을 할 수 있습니다.
     - 공감이 가는 글에는 좋아요도 가능합니다.
 
 ![image](https://github.com/user-attachments/assets/2971afb2-8c1e-4c0e-84f5-67a8d0a7a1b1)
 
-1. **주식 상세**
+3. **주식 상세**
     - 해당 종목의 실시간 지표를 제공합니다.
     - 즐겨찾기 개념의 주식을 모의로 보유할 수 있습니다.
 
