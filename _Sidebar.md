@@ -30,6 +30,8 @@
 - [Server와 Grafana연동하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/Server%EC%99%80-Grafana%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)
 - [Guest 로그인 중복 문제 해결](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/Guest-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%A4%91%EB%B3%B5-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
 
+## AI 리팩토링 기획안
+- [뉴스 요약 AI 서비스 기획안](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD-AI-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D%EC%95%88)
 
 ## AI리팩토링
 - [뉴스요약 AI 프롬프팅](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD-AI-%ED%94%84%EB%A1%AC-%ED%94%84%ED%8C%85)
