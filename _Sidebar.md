@@ -33,9 +33,10 @@
 ## AI 리팩토링 기획안
 - [뉴스 요약 AI 서비스 기획안](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD-AI-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D%EC%95%88)
 
-## AI리팩토링
+## AI 리팩토링 개발일지
 - [뉴스요약 AI 프롬프팅](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD-AI-%ED%94%84%EB%A1%AC-%ED%94%84%ED%8C%85)
 - [주식 학습 도우미 AI 프롬프팅](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%A3%BC%EC%8B%9D-%ED%95%99%EC%8A%B5-%EB%8F%84%EC%9A%B0%EB%AF%B8-AI-%ED%94%84%EB%A1%AC%ED%94%84%ED%8C%85)
+- [샘플 뉴스 데이터를 활용한 Clova 요약 성능 확인](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%83%98%ED%94%8C-%EB%89%B4%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-Clova-%EC%9A%94%EC%95%BD-%EC%84%B1%EB%8A%A5-%ED%99%95%EC%9D%B8)
 - [공동 개발 일지 - 뉴스 요약 AI 기능 도입 시도](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EA%B3%B5%EB%8F%99-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80-%E2%80%90-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD-AI-%EA%B8%B0%EB%8A%A5-%EB%8F%84%EC%9E%85-%EC%8B%9C%EB%8F%84)
 
 ## 성능개선
