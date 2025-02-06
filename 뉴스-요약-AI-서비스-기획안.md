@@ -10,7 +10,7 @@
 
 ### 현재 주식 상세 페이지
 
-![image](https://github.com/user-attachments/assets/fe40a5b3-1c11-4e0e-937c-5bb3063d8ed6)
+![image](https://github.com/user-attachments/assets/30d95550-c473-4b50-9a29-775bb487a8a3)
 - 현재 주식 페이지는 위처럼 주식의 단순한 정보와, 사용자들끼리 의견을 나눌 수 있는 채팅 기능만을 제공하고 있습니다.
 - 이 정보를 이용해서 앞으로의 동향을 파악하기에는 무리가 있다고 판단했습니다.
 
