@@ -232,3 +232,5 @@
 - date는 위에서 서술한 것처럼 `$('span._ARTICLE_DATE_TIME').attr('data-date-time')`를 이용해서 값을 가져왔다.
 - title는 위에서 서술한 것처럼 `$('#title_area').text();`를 통해서 값을 가져왔다.
 - content는 위에서 서술한 것처럼 `$('#dic_area').text();`를 통해서 값을 가져왔다. 
+
+#### 크롤링 이후인 AI요약과 DB 저장은 다른 개발일지를 통해서 서술할 예정이다.
