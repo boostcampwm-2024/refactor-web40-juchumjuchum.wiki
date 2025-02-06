@@ -30,9 +30,11 @@
 - [Server와 Grafana연동하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/Server%EC%99%80-Grafana%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)
 - [Guest 로그인 중복 문제 해결](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/Guest-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%A4%91%EB%B3%B5-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
 
+
 ## AI리팩토링
 - [뉴스요약 AI 프롬프팅](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD-AI-%ED%94%84%EB%A1%AC-%ED%94%84%ED%8C%85)
 - [주식 학습 도우미 AI 프롬프팅](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%A3%BC%EC%8B%9D-%ED%95%99%EC%8A%B5-%EB%8F%84%EC%9A%B0%EB%AF%B8-AI-%ED%94%84%EB%A1%AC%ED%94%84%ED%8C%85)
+- [공동 개발 일지 - 뉴스 요약 AI 기능 도입 시도](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EA%B3%B5%EB%8F%99-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80-%E2%80%90-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD-AI-%EA%B8%B0%EB%8A%A5-%EB%8F%84%EC%9E%85-%EC%8B%9C%EB%8F%84)
 
 ## 성능개선
 - [서버 시작하자마자 수천 개의 쿼리가 발생한다고요? - 서버 초기화 시간 90% 개선하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%9C%EB%B2%84-%EC%8B%9C%EC%9E%91%ED%95%98%EC%9E%90%EB%A7%88%EC%9E%90-%EC%88%98%EC%B2%9C-%EA%B0%9C%EC%9D%98-%EC%BF%BC%EB%A6%AC%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%9C%EB%8B%A4%EA%B3%A0%EC%9A%94%3F-%E2%80%90-%EC%84%9C%EB%B2%84-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%8B%9C%EA%B0%84-90%25-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
