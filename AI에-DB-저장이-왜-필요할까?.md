@@ -61,7 +61,7 @@ class NewsOrchestrationService {
   @Cron('19 15 0 * * *')
   async processNews(stockId: string) {
     // 1. 뉴스 수집
-    const stockNewsData = await this.newsCrawlingService.getNewsLinks(stockName);
+    const stockNewsData = await this.newsCrawlingService.crawling(stockName);
     
     // 2. AI 요약 생성
     const summarizedData = await this.newsSummaryService.summarizeNews(stockNewsData);
