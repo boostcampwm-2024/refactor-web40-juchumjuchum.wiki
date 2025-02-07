@@ -50,6 +50,7 @@
 
 ## 팀회고
 - [1주차 팀회고](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0)
+- [인공지능 리팩토링 1주차 팀회고](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 
 ## 학습 정리 
 - [성능 테스트와 부하, 스트레스 테스트](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%EB%B6%80%ED%95%98,-%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4-%ED%85%8C%EC%8A%A4%ED%8A%B8)    
