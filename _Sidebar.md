@@ -16,6 +16,8 @@
 ### 인공지능 리팩토링 1주차
 🤝[주간 계획(2월 3일)](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)   
 
+### 인공지능 리팩토링 2주차
+🤝[주간 계획(2월 10일)](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)   
 
 ## 개발일지   
 - [[1주 2일차 합동 개발 일지](marketCap 데이터 null 이슈 해결)](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%5B1%EC%A3%BC-2%EC%9D%BC%EC%B0%A8-%ED%95%A9%EB%8F%99-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80%5D(marketCap-%EB%8D%B0%EC%9D%B4%ED%84%B0-null-%EC%9D%B4%EC%8A%88-%ED%95%B4%EA%B2%B0))
