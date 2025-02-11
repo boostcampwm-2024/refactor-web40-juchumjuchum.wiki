@@ -44,6 +44,8 @@
 - [[AI 뉴스 요약]네이버 뉴스 크롤링 기능을 구현해보자](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%5BAI-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD%5D%EB%84%A4%EC%9D%B4%EB%B2%84-%EB%89%B4%EC%8A%A4-%ED%81%AC%EB%A1%A4%EB%A7%81-%EA%B8%B0%EB%8A%A5%EC%9D%84-%EA%B5%AC%ED%98%84%ED%95%B4%EB%B3%B4%EC%9E%90)
 - [AI 요약결과 db 저장](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/AI%EC%97%90-DB-%EC%A0%80%EC%9E%A5%EC%9D%B4-%EC%99%9C-%ED%95%84%EC%9A%94%ED%95%A0%EA%B9%8C%3F) 
 - [크롤링시 뉴스 카테고리 필터링 기능 추가하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%ED%81%AC%EB%A1%A4%EB%A7%81%EC%8B%9C-%EB%89%B4%EC%8A%A4-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%95%84%ED%84%B0%EB%A7%81-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)  
+- [클로바 API 응답 형식 오류 해결](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%ED%81%B4%EB%A1%9C%EB%B0%94-API-%EC%9D%91%EB%8B%B5-%ED%98%95%EC%8B%9D-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0)  
+
 
 ## 성능개선
 - [서버 시작하자마자 수천 개의 쿼리가 발생한다고요? - 서버 초기화 시간 90% 개선하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%9C%EB%B2%84-%EC%8B%9C%EC%9E%91%ED%95%98%EC%9E%90%EB%A7%88%EC%9E%90-%EC%88%98%EC%B2%9C-%EA%B0%9C%EC%9D%98-%EC%BF%BC%EB%A6%AC%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%9C%EB%8B%A4%EA%B3%A0%EC%9A%94%3F-%E2%80%90-%EC%84%9C%EB%B2%84-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%8B%9C%EA%B0%84-90%25-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
