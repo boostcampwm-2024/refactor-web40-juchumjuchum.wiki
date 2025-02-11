@@ -1,3 +1,42 @@
+## 개요
+
+- 인공지능 리팩토링 1주차에 "**뉴스 요약 AI 서비스**"를 기획하게 되었습니다.
+- 현재 프로젝트에서는 KOSPI/KOSDAQ에 상장된 종목들에 대한 정보를 제공하고 있고, 이 중에서 시가총액 상위 10개 종목에 대한 뉴스 요약 데이터를 제공하려고 하고 있습니다.
+- 1주차 데모 때 아직 해결하지 못한 이슈가 있었는데, 바로 **Clova가 제공하는 뉴스 요약 응답 형식이 일정하지 않다는 문제**였습니다.
+    - 잘못된 응답 예시
+        - 응답 필드의 key값이 stock_id, stock_name 이 아닌 stockId, stockName으로 오는 경우
+        - link 필들의 value값이 문자열 형태가 아닌 배열 형태로 오는 경우
+
+- 이에 따라 **Clova 뉴스 요약 응답을 원하는 형태로 받을 수 있게 하는 것**을 2주차 주요 목표로 잡게 되었습니다.
+
+### 의도한 응답 형식
+```
+{
+    stock_id: '005930',
+    stock_name: '삼성전자',
+    link: 'http://example1.com,http://example2.com',
+    title: '삼성전자 실적 호조',
+    summary: '실적이 좋습니다',
+    positive_content: '긍정적입니다',
+    negative_content: '해당사항 없음',
+}
+```
+
+### 실제 응답 형식
+```
+{
+    stockId: '005930',
+    stockName: '삼성전자',
+    link: 'http://example1.com,http://example2.com',  // 또는 ['http://example1.com','http://example2.com']
+    title: '삼성전자 실적 호조',
+    summary: '실적이 좋습니다',
+    positive_content: '긍정적입니다',
+    negative_content: '해당사항 없음',
+}
+```
+
+# 클로바 API 응답 형식 오류 해결 1일차
+
 ## 문제 상황
 
 - Clova API의 응답이 원하는 형태로 오지 않는 상황
@@ -69,9 +108,9 @@
 
 ## 문제 해결 시도 2
 
-- Clova Studio에서 프롬프트 엔지니어링을 통해 원하는 결과를 받아올 수 있는지 시도
+- Clova Studio에서 프롬프트 엔지니어링을 통해 원하는 결과를 받아올 수 있는지 시도해보았습니다.
 - zero-shot → few-shot
-    - 먼저 기존 프롬프트의 경우 입출력 형식을 지정해주었지만, 응답 결과 예시는 없었어서 이를 추가해보았습니다.
+    - 기존 프롬프트의 경우 입출력 형식을 지정해주었지만, 응답 결과 예시는 없었어서 이를 추가해보았습니다.
 
 ### 변경된 프롬프트 구조
 
@@ -97,8 +136,8 @@ JSON 형태로 예시 결과 추가
 
 ### 출력 예시 추가해보기
 
-- 1차 테스트
-    - 새롭게 요약된 내용을 “출력 예시”로 포함시켜서 요청
+- 테스트
+    - 새롭게 요약된 내용을 “출력 예시”로 포함시켜서 요청했습니다.
         
         ```
         [출력 예시]
@@ -115,55 +154,33 @@ JSON 형태로 예시 결과 추가
         ```
         
     - 결과
-        - 이전에도 한번 나왔었던 Text Too Long 에러 발생
-        - 시스템 프롬프트 길이도 늘어나고, 기사 내용 길이도 가변적이기 때문에 늘어나게 된다면 HCX-003이어도 Maximum Tokens 제한에 걸리는 것으로 판단됨
-        - 입출력 최대 합게 **8192** 토큰까지 가능, 입력은 최대 **7600** 토큰
-            - 입력 = 시스템 프롬프트 + 유저 프롬프트
-            
+        - 이전에도 한번 나왔었던 Text Too Long 에러 발생했습니다.
+        - 시스템 프롬프트 길이도 늘어나고, 기사 내용 길이도 가변적이기 때문에 HCX-003 모델이어도 Maximum Tokens 제한에 걸리는 것으로 판단되었습니다.
+            - Maximum Tokens: 입출력 최대 합게 **8192** 토큰까지 가능, 입력은 최대 **7600** 토큰
             
               ![응답 예시 1개 추가시 text too long](https://github.com/user-attachments/assets/1db01ed7-06b3-4e2b-892a-a97976186bf3)
 
-            
-
-- 2차 테스트
-    - 이전 기사 내용을 바탕으로 간추려서 예시 제공
-        
-        ```
-        [출력 예시]
-        {
-        	"stock_id":"005930",
-        	"stock_name":"삼성전자",
-        	"link":"https://n.news.naver.com/mnews/article/011/0004446447?sid=101,https://n.news.naver.com/mnews/article/003/0013046414?sid=101",
-        	"title":"삼성전자, 사법 리스크 해소와 새로운 협력 논의",
-        	"summary":"삼성전자는 이재용 회장의 사법 리스크가 해소되면서 경영 활동에 박차를 가할 것으로 예상된다. 또한, 손정의 소프트뱅크그룹 회장과 샘 올트먼 오픈AI 최고경영자와 회동하여 대규모 AI 데이터센터 설립 프로젝트인 '''스타게이트'''에 대한 협력을 논의할 것으로 알려져 미래 성장동력 확보에 대한 기대감이 높아지고 있다.",
-        	"positive_content":"사법 리스크 해소로 경영 활동 재개 및 그룹 컨트롤타워 재건 가속화. 잠재적 대규모 투자 유치 기회 확보",
-        	"negative_content":"해당사항 없음"
-        }
-        
-        ```
-        
-    - 결과
-        - 여전히 Text Too Long 에러 발생
+           
 
 ## 문제 해결 시도 3
 
-- 요약 요청을 보내기 전에 토큰 갯수를 먼저 계산해서, 만약 제한에 걸리는 양이라면 기사 내용을 하나씩 줄여가는 방식 시도
+- 요약 요청을 보내기 전에 토큰 개수를 먼저 계산해서, 만약 제한에 걸리는 양이라면 기사 내용을 하나씩 줄여가는 방식을 시도해 보았습니다.
 
-### 토큰 갯수 계산 요청
+### 토큰 개수 계산 요청
 
-- 참고자료: https://api.ncloud-docs.com/docs/clovastudio-tokenizerhcx
+- 참고자료: [토큰 계산기(챗)](https://api.ncloud-docs.com/docs/clovastudio-tokenizerhcx)
 - 예시 결과
-    - 시스템 프롬프트 토큰 계산
+    - 시스템 프롬프트 토큰 계산 결과
         
         ![토큰 갯수 계산 system](https://github.com/user-attachments/assets/fa0398d5-1e36-4fec-ac09-7309f614d6fd)
         
-    - 유저 프롬프트 토큰 계산
+    - 유저 프롬프트 토큰 계산 결과
         
         ![토큰 갯수 계산 user 1차](https://github.com/user-attachments/assets/db122c37-e7a0-4127-9d9c-8eccb9fca2a5)
         
-    - 입력 총합 **8142**(687 + 7455) 토큰으로 입력 제한(**7600**)을 넘는 현상 발생
+    - 입력 총합 **8142**(687 + 7455) 토큰으로 입력 제한(**7600**)을 넘는 현상이 발생하는 것을 확인할 수 있었습니다.
 
-### 토큰 갯수 계산 로직
+### 토큰 개수 계산 로직
 
 ```tsx
 async calculateToken(stockNewsData: CrawlingDataDto) {
@@ -201,7 +218,7 @@ async calculateToken(stockNewsData: CrawlingDataDto) {
 }
 ```
 
-### 토큰 갯수에 따라 뉴스 제거
+### 토큰 개수에 따라 뉴스 제거
 
 ```tsx
 // 토큰 수 계산
@@ -218,10 +235,11 @@ this.logger.info(`final token length: ${tokenLength}`);
 
 ### 최종 결과
 
-- 처음 5개의 종목은 요약이 가능했지만, 이후 5개는 실패
-- 분당 요청 토큰 갯수(TPM, Tokens Per Minute)가 기준치를 초과해서 요약 실패
-    - TPM 제한은 30,000
-    - 현재 요청량은 43,273
+- 처음 5개의 종목은 요약이 가능했지만, 이후 5개는 실패했습니다.
+    - 처음 5개 종목의 요약 응답은 프롬프트에 명시해주었던 출력 형식을 만족하는 형태로 왔습니다. (stock_id, stock_name, link, ...)
+    - 이후 5개 종목의 경우 분당 요청 토큰 갯수(TPM, Tokens Per Minute)가 기준치를 초과해서 요약 실패하는 것으로 판단되었습니다.
+        - TPM 제한은 30,000
+        - 현재 요청량은 43,273
 ```
 [2025-02-10 17:13:56.667][info]: token length: 8025
 [2025-02-10 17:13:56.667][warn]: Token length is too long. Reducing news data
@@ -264,3 +282,84 @@ this.logger.info(`final token length: ${tokenLength}`);
 [2025-02-10 17:15:25.201][error]: Failed to summarize news
 
 ```
+
+
+---
+
+# 클로바 API 응답 형식 오류 해결 2일차
+
+## 다시 발생한 에러
+
+- 1일차에 응답 형식에 대한 문제는 어느 정도 해결이 된 것 같았으나, 2일차에 똑같은 프롬프트를 사용해도 응답 형식이 이상해지는 문제가 발생했습니다.
+
+### 문제 상황1
+
+- stockId, stockName 필드 key값에 대한 문제가 여전히 존재
+
+  ![image](https://github.com/user-attachments/assets/1cfec030-5688-4617-8d79-8c8a5f66a8a3)
+
+
+### 문제 상황2
+
+- JSON 형태로 응답이 오지 않는 문제가 새롭게 발생
+  
+  ![image](https://github.com/user-attachments/assets/24113835-718d-4846-9094-3ac3dc55f718)
+
+
+## 팀원분들과 함께한 응답 형식 문제 해결 과정
+
+### 프롬프트 다시 갈아엎기
+
+- 팀원분들의 도움과 함께 새롭게 시도해 보았습니다.
+- 프롬프트에서 제약 사항에 형식에 대한 조건을 더 명확하고 자세하게 작성했습니다. (JSON 형태로 가져오는 것을 최우선으로 적용했습니다)
+- 또한, 출력 예시의 경우 너무 긴 형태보다 간단하지만 형식은 확실하게 파악할 수 있는 형태로 변경했습니다.
+
+#### 변경된 프롬프트의 핵심 내용
+
+```
+    [제약 사항]
+    1. 모든 뉴스 기사의 내용을 종합적으로 고려하여 분석합니다.
+    2. positive_content 와 negative_content 내용이 없는 경우 "해당사항 없음"으로 작성합니다.
+    3. 요약과 분석은 객관적이고 사실에 기반하여 작성합니다.
+    4. 특정 종목의 stock_id를 모르는 경우 빈 문자열("")을 반환합니다.
+    5. 반드시 JSON 형식으로만 응답하며, 다른 어떤 텍스트도 포함하지 않습니다.
+    6. JSON 응답 전후에 어떠한 설명이나 부가 텍스트를 추가하지 않습니다.
+    7. JSON의 각 필드는 큰따옴표(")로 묶어야 합니다.
+    8. 응답은 단일 JSON 객체여야 하며, 최상위 레벨에 다른 텍스트가 있으면 안 됩니다.
+    
+    [응답 예시]
+    {
+      "stock_id": "035720",
+      "stock_name": "카카오",
+      "link": "http://example1.com, http://example2.com",
+      "title": "카카오 실적 발표",
+      "summary": "실적 내용 요약...",
+      "positive_content": "긍정적 내용...",
+      "negative_content": "해당사항 없음"
+    }
+```
+
+### 기사 원문의 내용 줄이기
+
+- 각 종목당 10개 기사를 요약하는 것이 기존 목표였지만, 이 경우 토큰 사용량이 크고 부정확한 응답 형식을 사용할 가능성이 높아 보여서 기사 개수를 종목당 5개로 줄였습니다.
+
+  - display=10 -> display=5
+
+```ts
+// naver news API 이용해 뉴스 정보 얻어오기
+  async getNewsLinks(stockName: string) {
+    const encodedStockName = encodeURI(stockName);
+    const newsUrl = `${process.env.NAVER_NEWS_URL}?query=${encodedStockName}&display=5&sort=sim`;
+    ...
+  }
+```
+
+### 최종 결과
+
+- 최종적으로 총 10개의 종목에 대하여 각 종목당 5개의 기사 내용을 바탕으로 뉴스 요약 데이터를 생성하고 저장하는 데 성공할 수 있었습니다.
+
+  ![image](https://github.com/user-attachments/assets/1e7dc012-0261-4601-b170-e2b00ae1261c)
+
+---
+
+
