@@ -48,6 +48,7 @@
 - [클로바 API 응답 형식 검증하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%ED%81%B4%EB%A1%9C%EB%B0%94-API-%EC%9D%91%EB%8B%B5-%ED%98%95%EC%8B%9D-%EA%B2%80%EC%A6%9D%ED%95%98%EA%B8%B0)  
 - [주식 상세 페이지 차트 버그 해결하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%A3%BC%EC%8B%9D-%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%B0%A8%ED%8A%B8-%EB%B2%84%EA%B7%B8-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
 - [NewsSummaryService를 위한 커스텀 에러 구현](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/NewsSummaryService%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%BB%A4%EC%8A%A4%ED%85%80-%EC%97%90%EB%9F%AC-%EA%B5%AC%ED%98%84)
+- [실시간 주식 데이터 스로틀링 구현](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/_Sidebar/_edit)
 
 ## 성능개선
 - [서버 시작하자마자 수천 개의 쿼리가 발생한다고요? - 서버 초기화 시간 90% 개선하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%9C%EB%B2%84-%EC%8B%9C%EC%9E%91%ED%95%98%EC%9E%90%EB%A7%88%EC%9E%90-%EC%88%98%EC%B2%9C-%EA%B0%9C%EC%9D%98-%EC%BF%BC%EB%A6%AC%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%9C%EB%8B%A4%EA%B3%A0%EC%9A%94%3F-%E2%80%90-%EC%84%9C%EB%B2%84-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%8B%9C%EA%B0%84-90%25-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
