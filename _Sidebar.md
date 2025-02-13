@@ -45,6 +45,7 @@
 - [AI 요약결과 db 저장](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/AI%EC%97%90-DB-%EC%A0%80%EC%9E%A5%EC%9D%B4-%EC%99%9C-%ED%95%84%EC%9A%94%ED%95%A0%EA%B9%8C%3F) 
 - [크롤링시 뉴스 카테고리 필터링 기능 추가하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%ED%81%AC%EB%A1%A4%EB%A7%81%EC%8B%9C-%EB%89%B4%EC%8A%A4-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%95%84%ED%84%B0%EB%A7%81-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)  
 - [클로바 API 응답 형식 오류 해결](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%ED%81%B4%EB%A1%9C%EB%B0%94-API-%EC%9D%91%EB%8B%B5-%ED%98%95%EC%8B%9D-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0)  
+- [주식 상세 페이지 차트 버그 해결하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%A3%BC%EC%8B%9D-%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%B0%A8%ED%8A%B8-%EB%B2%84%EA%B7%B8-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
 
 
 ## 성능개선
