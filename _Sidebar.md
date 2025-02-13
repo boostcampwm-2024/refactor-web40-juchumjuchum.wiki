@@ -48,7 +48,7 @@
 - [클로바 API 응답 형식 검증하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%ED%81%B4%EB%A1%9C%EB%B0%94-API-%EC%9D%91%EB%8B%B5-%ED%98%95%EC%8B%9D-%EA%B2%80%EC%A6%9D%ED%95%98%EA%B8%B0)  
 - [주식 상세 페이지 차트 버그 해결하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%A3%BC%EC%8B%9D-%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%B0%A8%ED%8A%B8-%EB%B2%84%EA%B7%B8-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
 - [NewsSummaryService를 위한 커스텀 에러 구현](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/NewsSummaryService%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%BB%A4%EC%8A%A4%ED%85%80-%EC%97%90%EB%9F%AC-%EA%B5%AC%ED%98%84)
-- [실시간 주식 데이터 스로틀링 구현](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/_Sidebar/_edit)
+- [실시간 주식 데이터 스로틀링 구현](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%A3%BC%EC%8B%9D-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8A%A4%EB%A1%9C%ED%8B%80%EB%A7%81-%EA%B5%AC%ED%98%84)
 - [AI 기반 주식 뉴스 처리 시스템의 안정성 개선](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/AI-%EA%B8%B0%EB%B0%98-%EC%A3%BC%EC%8B%9D-%EB%89%B4%EC%8A%A4-%EC%B2%98%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%98-%EC%95%88%EC%A0%95%EC%84%B1-%EA%B0%9C%EC%84%A0)
 
 ## 성능개선
