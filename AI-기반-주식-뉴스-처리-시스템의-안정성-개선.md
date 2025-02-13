@@ -48,6 +48,8 @@ const finalSummarizedData = {
 for (const stock of this.STOCK_INFO) {
   const result = await this.processStockNews(stock);
   results.push(result);
+  //다음 종목 처리 전 대기(3초)
+  await new Promise(resolve => setTimeout(resolve, this.PROCESS_DELAY)); 
 ```
 
 ### 2.3 재시도 로직 구현
