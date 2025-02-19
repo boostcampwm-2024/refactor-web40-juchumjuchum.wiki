@@ -51,6 +51,8 @@
 - [실시간 주식 데이터 스로틀링 구현](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%A3%BC%EC%8B%9D-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8A%A4%EB%A1%9C%ED%8B%80%EB%A7%81-%EA%B5%AC%ED%98%84)
 - [AI 기반 주식 뉴스 처리 시스템의 안정성 개선](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/AI-%EA%B8%B0%EB%B0%98-%EC%A3%BC%EC%8B%9D-%EB%89%B4%EC%8A%A4-%EC%B2%98%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%98-%EC%95%88%EC%A0%95%EC%84%B1-%EA%B0%9C%EC%84%A0)
 - [크롤링에 날짜 필터링을 적용하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%ED%81%AC%EB%A1%A4%EB%A7%81%EC%97%90-%EB%82%A0%EC%A7%9C-%ED%95%84%ED%84%B0%EB%A7%81%EC%9D%84-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+- [뉴스 요약 코사인 유사도 도입](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD-%EC%BD%94%EC%82%AC%EC%9D%B8-%EC%9C%A0%EC%82%AC%EB%8F%84-%EB%8F%84%EC%9E%85)
+
 
 ## 성능개선
 - [서버 시작하자마자 수천 개의 쿼리가 발생한다고요? - 서버 초기화 시간 90% 개선하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%9C%EB%B2%84-%EC%8B%9C%EC%9E%91%ED%95%98%EC%9E%90%EB%A7%88%EC%9E%90-%EC%88%98%EC%B2%9C-%EA%B0%9C%EC%9D%98-%EC%BF%BC%EB%A6%AC%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%9C%EB%8B%A4%EA%B3%A0%EC%9A%94%3F-%E2%80%90-%EC%84%9C%EB%B2%84-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%8B%9C%EA%B0%84-90%25-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
