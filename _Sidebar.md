@@ -57,7 +57,8 @@
 ## 성능개선
 - [서버 시작하자마자 수천 개의 쿼리가 발생한다고요? - 서버 초기화 시간 90% 개선하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%84%9C%EB%B2%84-%EC%8B%9C%EC%9E%91%ED%95%98%EC%9E%90%EB%A7%88%EC%9E%90-%EC%88%98%EC%B2%9C-%EA%B0%9C%EC%9D%98-%EC%BF%BC%EB%A6%AC%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%9C%EB%8B%A4%EA%B3%A0%EC%9A%94%3F-%E2%80%90-%EC%84%9C%EB%B2%84-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%8B%9C%EA%B0%84-90%25-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
 - [주식 조회수 기반 TOP N 쿼리 성능 개선](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%EC%A3%BC%EC%8B%9D-%EC%A1%B0%ED%9A%8C%EC%88%98-%EA%B8%B0%EB%B0%98-TOP-N-%EC%BF%BC%EB%A6%AC-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
-- [크롤링시 뉴스 카테고리 필터링 기능 추가하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%ED%81%AC%EB%A1%A4%EB%A7%81%EC%8B%9C-%EB%89%B4%EC%8A%A4-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%95%84%ED%84%B0%EB%A7%81-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)   
+- [크롤링시 뉴스 카테고리 필터링 기능 추가하기](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/%ED%81%AC%EB%A1%A4%EB%A7%81%EC%8B%9C-%EB%89%B4%EC%8A%A4-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%ED%95%84%ED%84%B0%EB%A7%81-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
+- [Ngrinder 부하테스트](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/nGrinder-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 ## 리팩토링
 - [AI 리팩토링 아이디어](https://github.com/boostcampwm-2024/refactor-web40-juchumjuchum/wiki/AI-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4)
 
